@@ -1,0 +1,13 @@
+# Real collection data never goes in the repository
+investigations/
+!examples/investigations/
+triage-output/
+collection-log*.csv
+!examples/collection-log.csv
+*.log
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
