@@ -1,0 +1,19 @@
+{
+  "timestamp": "20260101_101500",
+  "query": "logs cloud subscription",
+  "refined_query": "logs cloud subscription (refined)",
+  "model": "example-model",
+  "results_count": 50,
+  "scraped_count": 2,
+  "sources": [
+    {
+      "title": "Example log search service",
+      "link": "http://eqmtfedhqi6kww2ollc52gfgvpy7k72f45j7l7etikjpgcc2g4lzobyd.onion/pricing"
+    },
+    {
+      "title": "Example database shop",
+      "link": "http://qjgybvyzqxyifitjs6unxcfv2houln3x242ylub5enrqhyq332l653qd.onion/"
+    }
+  ],
+  "summary": "Pricing page at http://eqmtfedhqi6kww2ollc52gllc52gfgvpy7k72f45j7l7etikjpgcc2g4lzobyd.onion/pricing lists weekly and monthly plans."
+}

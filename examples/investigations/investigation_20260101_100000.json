@@ -1,0 +1,23 @@
+{
+  "timestamp": "20260101_100000",
+  "query": "stealer logs price",
+  "refined_query": "stealer logs price (refined)",
+  "model": "example-model",
+  "results_count": 50,
+  "scraped_count": 3,
+  "sources": [
+    {
+      "title": "Example database shop",
+      "link": "http://qjgybvyzqxyifitjs6unxcfv2houln3x242ylub5enrqhyq332l653qd.onion/"
+    },
+    {
+      "title": "Example log search service",
+      "link": "http://eqmtfedhqi6kww2ollc52gfgvpy7k72f45j7l7etikjpgcc2g4lzobyd.onion/"
+    },
+    {
+      "title": "Example market listing",
+      "link": "http://rwiaduzmnjyd3fmsdj3rcucq6m65qi6t6fzqxu2scxol5sww3qqnztyd.onion/offer/1"
+    }
+  ],
+  "summary": "A log search service at http://eqmtfedhqi6kww2ollc52gfgvpy7k72f45j7l7etikjpgcc2g4lzobyd.onion offers subscriptions."
+}

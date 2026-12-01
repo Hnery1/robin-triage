@@ -1,0 +1,10 @@
+[project]
+name = "robin-triage"
+version = "0.1.0"
+description = "Triage saved Robin dark web OSINT investigations: validate onion addresses, defang links, measure source saturation, and flag AI summary errors."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

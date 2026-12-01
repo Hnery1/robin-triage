@@ -1,0 +1,19 @@
+{
+  "timestamp": "20260101_103000",
+  "query": "corporate access for sale",
+  "refined_query": "corporate access for sale (refined)",
+  "model": "example-model",
+  "results_count": 50,
+  "scraped_count": 2,
+  "sources": [
+    {
+      "title": "Example market listing",
+      "link": "http://rwiaduzmnjyd3fmsdj3rcucq6m65qi6t6fzqxu2scxol5sww3qqnztyd.onion/offer/2"
+    },
+    {
+      "title": "Example link directory",
+      "link": "http://gmyxq6eovy7awfgjwb53xnrdfp5encoh6e2o5ku5vltavouw3zjwanid.onion/"
+    }
+  ],
+  "summary": "The directory links to a forum at http://j22buku57zyhelxem4ng2h6mneq4e3gixs2u4vrs6xt5oqbvffacy3id.onion."
+}
